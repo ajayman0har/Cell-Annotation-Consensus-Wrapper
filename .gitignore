@@ -15,3 +15,6 @@ __pycache__/
 
 # Outputs (regenerate from scripts, don't need to version them)
 *.png
+
+# Exception: the small tutorial test dataset IS meant to be committed
+!tutorial_data/tutorial_test_data.h5ad
