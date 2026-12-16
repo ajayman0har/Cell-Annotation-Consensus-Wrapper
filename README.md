@@ -159,12 +159,13 @@ data by changing `H5AD_PATH`.
 - **Direct benchmark against popV** (Ergen et al. 2024) - popV uses a
   simple unweighted majority vote across ~8 reference-dependent methods;
   this wrapper uses weighted voting via cluster purity and includes
-  reference-free marker-based methods. Benchmark setup blocked on Windows
-  build issues for two of popV's dependencies (`tiledbsoma`, `harmonypy`
-  have no Windows binaries - confirmed no Windows support exists via
-  conda-forge or bioconda either). Next step: either install the MSVC
-  Build Tools and compile from source, or run via WSL, where both
-  packages have working Linux builds.
+  reference-free marker-based methods. A direct run was attempted and
+  found to be blocked by two of popV's dependencies (`tiledbsoma`,
+  `harmonypy`) having no Windows support via pip, conda-forge, or
+  bioconda. After discussion, this was scoped out as a documented
+  platform limitation rather than pursued further (e.g. via WSL or a
+  from-source MSVC build) - the conceptual methodological differences
+  above are stated plainly instead of an empirical head-to-head.
 - **Cross-tissue generalization** (adipose, brain) - scaffolded in
   `config.py`'s tissue-keyed design, but needs real reference data
   sourced, ingested, and (for scANVI) trained from scratch for each new

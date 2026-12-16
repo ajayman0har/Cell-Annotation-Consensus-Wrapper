@@ -239,11 +239,17 @@ retains detection of real cross-method disagreement.
   independently benchmarked against alternative marker sets; its
   "unknown" rate (cells matching no signature confidently) varies
   substantially across cell types and datasets.
-- A direct benchmark against popV (Ergen et al., *Nature Genetics* 2024),
-  an existing consensus-voting framework using unweighted majority vote
-  across reference-dependent methods only, was planned but not completed
-  at time of writing due to Windows-platform build incompatibilities in
-  two of its dependencies (`tiledbsoma`, `harmonypy`).
+- A direct empirical benchmark against popV (Ergen et al., *Nature
+  Genetics* 2024), an existing consensus-voting framework using
+  unweighted majority vote across reference-dependent methods only, was
+  attempted and found blocked by two of its dependencies (`tiledbsoma`,
+  `harmonypy`) lacking Windows support through any standard channel
+  (pip, conda-forge, or bioconda). This was scoped out as a platform
+  limitation rather than pursued via a non-standard build (e.g. WSL);
+  Sections 7.3 and this document's framing throughout state the
+  conceptual methodological differences (weighted vs. unweighted
+  consensus; inclusion of reference-free marker-based methods) without
+  an accompanying empirical comparison.
 
 ## References
 
